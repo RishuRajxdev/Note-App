@@ -1,0 +1,116 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Open Sans", sans-serif;
+}
+
+/* Main Background */
+body {
+    background-color: #000000; /* pure black */
+    color: #E7E9EA;
+}
+
+/* Header */
+header {
+    background-color: #000000;
+    border-bottom: 1px solid #2F3336;
+}
+
+header h1 {
+    color: #f3f3f3;
+    font-family: "Roboto", sans-serif;
+    text-align: center;
+    padding: 20px 10px;
+}
+
+/* Note Box */
+.box {
+    background: #000000;
+    border: 1px solid #2F3336;
+    border-radius: 16px;
+    padding: 15px;
+    width: 300px;
+    margin: 16px;
+    float: left;
+    transition: transform 0.2s ease, background 0.2s;
+}
+
+.box:hover {
+    background: #080808;
+    transform: translateY(-3px);
+}
+
+.box h1 {
+    font-size: 18px;
+    margin-bottom: 10px;
+    color: #E7E9EA;
+}
+
+.box p {
+    font-size: 1.05em;
+    margin-bottom: 20px;
+    color: #71767B;
+}
+
+/* Buttons */
+.box button {
+    background-color: #1DA1F2;
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 999px; /* fully rounded */
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background 0.2s ease;
+}
+
+.box button:hover {
+    background-color: #1A8CD8;
+}
+
+/* Form */
+form {
+    width: 500px;
+    margin: 50px 16px 30px;
+    padding: 20px;
+    border-radius: 16px;
+    background: #000000;
+    border: 1px solid #2F3336;
+}
+
+form input,
+form textarea {
+    width: 100%;
+    border: 1px solid #2F3336;
+    padding: 10px;
+    outline: none;
+    font-size: 16px;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    background: #000000;
+    color: #E7E9EA;
+}
+
+form input:focus,
+form textarea:focus {
+    border-color: #1DA1F2;
+}
+
+/* Form Button */
+form button {
+    background: #1DA1F2;
+    color: #fff;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 999px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: 600;
+    transition: background 0.2s ease;
+}
+
+form button:hover {
+    background: #1A8CD8;
+}

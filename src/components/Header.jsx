@@ -1,10 +1,13 @@
 import React from "react";
-
 function Header() {
     return (
-        <header>
-            <h1>NOTE APP</h1>
-        </header>
+        <nav className="bar">
+            <h1>oneNote</h1>
+            <ul className="list">
+                <li>Recent</li>
+                <li>About</li>
+            </ul>
+        </nav>
     );
 }
 

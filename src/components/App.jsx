@@ -5,30 +5,33 @@ import CreateNotes from "./CreateNotes";
 
 function App() {
     const [notes, createNotes] = useState([]);
+    const [darkMode, setDarkMode] = useState(true);
 
     function addNote(newNote) {
         createNotes(oldNotes => {
-            return [...oldNotes, newNote];
+            return [...oldNotes, { ...newNote, id: crypto.randomUUID() }];
         });
     }
 
     function removeNote(id) {
         createNotes(oldNotes => {
-            return oldNotes.filter((noteContent, serial) => {
-                return serial !== id;
-            });
+            return oldNotes.filter(note => note.id !== id);
         });
     }
 
+    function toggleTheme() {
+        setDarkMode(prev => !prev);
+    }
+
     return (
-        <div>
-            <Header />
+        <div data-theme={darkMode ? "dark" : "light"}>
+            <Header onToggleTheme={toggleTheme} darkMode={darkMode} />
             <CreateNotes add={addNote} />
-            {notes.map((noteContent, serial) => {
+            {notes.map((noteContent) => {
                 return (
                     <Note
-                        key={serial}
-                        id={serial}
+                        key={noteContent.id}
+                        id={noteContent.id}
                         heading={noteContent.heading}
                         text={noteContent.text}
                         onDelete={removeNote}
